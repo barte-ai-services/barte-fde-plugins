@@ -51,7 +51,9 @@ folder names are in English; what the client reads on screen is Portuguese.
 Get three things before reading any code: the proposal file, the client's
 repository, and who will present.
 
-The proposal is normally a single HTML file. Read it whole. If there is no proposal
+The proposal is normally a single HTML file. Read it whole. When the client saw a
+demo built with `building-demos`, the proposal is that demo's cockpit and its
+`<client>-demo-feedback.md`: what the client clicked, decided and asked for. If there is no proposal
 and no repository yet, this is the stand-alone track: follow
 `references/standalone-template.md` instead of steps 2 to 9.
 
@@ -242,6 +244,10 @@ The stand-alone track keeps its own references: `references/template-architectur
 `references/template-data.md`. Its scaffold is `scripts/new-demo.sh`.
 
 ## When this skill does not apply
+
+- **The first demo, inside Claude.** Before there is a proof of value, the demo
+  runs on Claude's connectors, a routine and a published cockpit, with no
+  backend: use `building-demos`.
 
 - **Writing the proposal.** The single-file HTML that goes into a commercial
   proposal is made before this skill starts. This skill takes it as input.
